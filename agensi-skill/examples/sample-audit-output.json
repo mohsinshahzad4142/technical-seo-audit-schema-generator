@@ -1,0 +1,171 @@
+{
+  "score": 59,
+  "grade": "D",
+  "auditedAt": "2026-12-10T12:00:00.000Z",
+  "source": "examples/sample-page.html",
+  "summary": {
+    "passed": 3,
+    "warnings": 4,
+    "critical": 1,
+    "totalChecks": 8,
+    "wordCount": 59
+  },
+  "extracted": {
+    "title": "CloudSync Backup Software for Small Business Teams and Agencies",
+    "titleLength": 64,
+    "metaDescription": "Automated encrypted backups for agencies.",
+    "metaDescriptionLength": 41,
+    "h1Count": 1,
+    "h1Texts": [
+      "Automated Cloud Backups Built for Modern Agencies"
+    ],
+    "h2Count": 2,
+    "h2Texts": [
+      "Zero-Downtime Incremental Snapshots",
+      "Predictable Per-Workspace Pricing"
+    ],
+    "canonicalUrl": null,
+    "totalImages": 2,
+    "imagesMissingAlt": [
+      "/assets/encryption-diagram.png"
+    ],
+    "htmlLang": "en",
+    "hasViewport": true,
+    "ogTitle": null,
+    "ogDescription": null,
+    "jsonLdCount": 0,
+    "jsonLdTypes": []
+  },
+  "checks": [
+    {
+      "id": "title-tag",
+      "category": "Metadata",
+      "label": "Document Title Tag",
+      "status": "warning",
+      "score": 14,
+      "maxScore": 20,
+      "currentValue": "64 chars: \"CloudSync Backup Software for Small Business Teams and Agencies\"",
+      "detail": "Title exceeds 60 characters (64 chars) and may truncate in Google search results.",
+      "recommendation": "Trim the title to 60 characters or fewer while keeping primary keywords first.",
+      "fixSnippet": "<title>CloudSync Backup Software for Small Business Teams an...</title>"
+    },
+    {
+      "id": "meta-description",
+      "category": "Metadata",
+      "label": "Meta Description",
+      "status": "warning",
+      "score": 12,
+      "maxScore": 20,
+      "currentValue": "41 chars",
+      "detail": "Meta description is brief (41 chars; ideal is 120–160).",
+      "recommendation": "Add concrete benefits or differentiators to reach 120–160 characters.",
+      "fixSnippet": "<meta name=\"description\" content=\"Automated encrypted backups for agencies. Learn features, pricing, and technical specs.\" />"
+    },
+    {
+      "id": "h1-heading",
+      "category": "Structure",
+      "label": "Primary H1 Heading",
+      "status": "pass",
+      "score": 12,
+      "maxScore": 12,
+      "currentValue": "1 H1: \"Automated Cloud Backups Built for Modern Agencies\"",
+      "detail": "Document has a single, clear <h1> headline.",
+      "recommendation": "No action needed."
+    },
+    {
+      "id": "h2-hierarchy",
+      "category": "Structure",
+      "label": "H2 Section Hierarchy",
+      "status": "pass",
+      "score": 8,
+      "maxScore": 8,
+      "currentValue": "2 H2 subheadings",
+      "detail": "Logical H1 → H2 section breakdown is present without skipped heading levels.",
+      "recommendation": "No action needed."
+    },
+    {
+      "id": "image-alt",
+      "category": "Accessibility & Media",
+      "label": "Image Alt Attributes",
+      "status": "warning",
+      "score": 8,
+      "maxScore": 15,
+      "currentValue": "1 of 2 missing alt",
+      "detail": "Missing alt attributes on: /assets/encryption-diagram.png.",
+      "recommendation": "Add descriptive alt attributes to all informative images for Image Search and WCAG compliance.",
+      "fixSnippet": "<img src=\"/assets/encryption-diagram.png\" alt=\"Descriptive summary of image subject\" />"
+    },
+    {
+      "id": "canonical-url",
+      "category": "Crawlability",
+      "label": "Canonical Link Tag",
+      "status": "critical",
+      "score": 0,
+      "maxScore": 15,
+      "currentValue": "Missing canonical link",
+      "detail": "No <link rel=\"canonical\"> found. Duplicate query parameters may split ranking equity.",
+      "recommendation": "Add a self-referencing canonical link with a full HTTPS URL.",
+      "fixSnippet": "<link rel=\"canonical\" href=\"https://example.com/your-page-slug\" />"
+    },
+    {
+      "id": "mobile-lang",
+      "category": "Technical",
+      "label": "Language & Mobile Viewport",
+      "status": "pass",
+      "score": 5,
+      "maxScore": 5,
+      "currentValue": "lang=\"en\" · viewport present",
+      "detail": "Both <html lang> and responsive viewport meta tag are declared.",
+      "recommendation": "No action needed."
+    },
+    {
+      "id": "social-schema",
+      "category": "Rich Results & Social",
+      "label": "Open Graph & JSON-LD Schema",
+      "status": "warning",
+      "score": 0,
+      "maxScore": 5,
+      "currentValue": "Missing Open Graph (og:title, og:description) & JSON-LD Schema",
+      "detail": "Adding Open Graph (og:title, og:description) & JSON-LD Schema unlocks Rich Results and clean social share previews.",
+      "recommendation": "Use the Schema Generator to embed a <script type=\"application/ld+json\"> block.",
+      "fixSnippet": "<meta property=\"og:title\" content=\"Page Title\" />\n<meta property=\"og:description\" content=\"Concise social summary.\" />"
+    }
+  ],
+  "fixes": [
+    {
+      "id": "fix-title-truncate",
+      "priority": "medium",
+      "title": "Shorten <title> under 60 characters",
+      "issue": "Current title is 64 characters and risks pixel truncation.",
+      "snippet": "<title>CloudSync Backup Software for Small Business Teams an</title>"
+    },
+    {
+      "id": "fix-meta-desc-short",
+      "priority": "low",
+      "title": "Expand meta description",
+      "issue": "Description is 41 characters; expanding to 120–160 characters improves SERP footprint.",
+      "snippet": "<meta name=\"description\" content=\"Automated encrypted backups for agencies. Explore specifications, benchmarks, and implementation steps.\" />"
+    },
+    {
+      "id": "fix-image-alt",
+      "priority": "high",
+      "title": "Add alt text to 1 image(s)",
+      "issue": "Images without alt attributes cannot be indexed for image search or read by screen readers.",
+      "snippet": "<img src=\"/assets/encryption-diagram.png\" alt=\"Descriptive summary of what is shown\" />"
+    },
+    {
+      "id": "fix-canonical",
+      "priority": "high",
+      "title": "Add self-referencing canonical URL",
+      "issue": "Missing <link rel=\"canonical\"> leaves duplicate URL variants unresolved.",
+      "snippet": "<link rel=\"canonical\" href=\"https://example.com/your-page-slug\" />"
+    },
+    {
+      "id": "fix-jsonld",
+      "priority": "medium",
+      "title": "Embed Schema.org JSON-LD structured data",
+      "issue": "No valid <script type=\"application/ld+json\"> block found.",
+      "snippet": "Run `npx tsx scripts/generate-schema.ts --type Article` to generate ready-to-embed JSON-LD."
+    }
+  ]
+}

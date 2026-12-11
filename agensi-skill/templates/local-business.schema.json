@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Northbound Specialty Roasters",
+  "description": "Small-batch coffee roastery and espresso bar in Seattle serving single-origin pour-overs and pastries.",
+  "url": "https://northboundroasters.example.com",
+  "telephone": "+1-206-555-0194",
+  "priceRange": "$$",
+  "image": "https://northboundroasters.example.com/storefront.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "418 Pine Street",
+    "addressLocality": "Seattle",
+    "addressRegion": "WA",
+    "postalCode": "98101",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 47.6114,
+    "longitude": -122.3372
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "07:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday", "Sunday"],
+      "opens": "08:00",
+      "closes": "17:00"
+    }
+  ],
+  "sameAs": [
+    "https://www.instagram.com/northboundroasters"
+  ]
+}

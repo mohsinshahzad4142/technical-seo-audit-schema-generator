@@ -1,0 +1,8 @@
+{
+  "name": "SearchLens — Technical SEO Audit & Schema Generator",
+  "description": "Technical SEO HTML auditor with a 0–100 score gauge, actionable fix snippets, and Schema.org JSON-LD generator for Article, Product, LocalBusiness, and FAQPage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

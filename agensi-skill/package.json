@@ -1,0 +1,34 @@
+{
+  "name": "technical-seo-schema-auditor",
+  "version": "1.0.0",
+  "description": "Agensi AI Agent Skill for deterministic Technical SEO HTML auditing and Schema.org JSON-LD generation using Node.js, TypeScript, and cheerio.",
+  "type": "module",
+  "main": "scripts/audit-seo.ts",
+  "scripts": {
+    "audit": "tsx scripts/audit-seo.ts",
+    "schema": "tsx scripts/generate-schema.ts",
+    "typecheck": "tsc --noEmit",
+    "example:audit": "tsx scripts/audit-seo.ts examples/sample-page.html",
+    "example:markdown": "tsx scripts/audit-seo.ts examples/sample-page.html --format markdown"
+  },
+  "keywords": [
+    "seo",
+    "technical-seo",
+    "json-ld",
+    "schema-org",
+    "agensi-skill",
+    "cheerio"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.8.2"
+  }
+}

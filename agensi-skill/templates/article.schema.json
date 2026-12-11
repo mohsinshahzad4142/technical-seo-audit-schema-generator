@@ -1,0 +1,28 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://example.com/blog/technical-seo-checklist"
+  },
+  "headline": "Technical SEO Checklist for High-Converting Web Apps",
+  "description": "A practical engineering guide covering metadata, canonical tags, heading hierarchy, and JSON-LD structured data.",
+  "image": [
+    "https://example.com/images/technical-seo-guide.jpg"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Jordan Rivera",
+    "url": "https://example.com/authors/jordan-rivera"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "SearchLens Engineering",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://example.com/logo.png"
+    }
+  },
+  "datePublished": "2026-03-15",
+  "dateModified": "2026-03-20"
+}
